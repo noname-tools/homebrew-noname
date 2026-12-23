@@ -1,28 +1,28 @@
 class Noname < Formula
-  desc "Calm, beautiful terminal front end for Claude Code"
+  desc "Quiet terminal UI for Claude Code, written in Rust"
   homepage "https://github.com/noname-tools/noname"
-  version "0.3.0"
+  version "0.4.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-aarch64-apple-darwin.tar.gz"
-      sha256 "ecab55efd3dd402806d45a37f2dfd625c6c1d80c33f735e0c30b1434d32ac4b8"
+      sha256 "fbdd83a3903d72fe79c1149e4d62f01544fe1b4744e377ef7c5cdb825a0b896e"
     end
     on_intel do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-x86_64-apple-darwin.tar.gz"
-      sha256 "290ecfee67a6b4616607edac9c42213f3f7d23f73ef21a8f4bb1b25ace2ce19f"
+      sha256 "32ef48c60bec861703eaea2a7b7a07e89e4bf3da323a66859a32e2fa2394eee3"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "a576bd706bdd3de25d0dd67ab0388b87a8b92477732663fffff46d8a2a08ba67"
+      sha256 "26f85fc475628960965fd226e42e8293c7c29866c1471d5283dba1753809bac3"
     end
     on_intel do
       url "https://github.com/noname-tools/noname/releases/download/v#{version}/noname-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "1bbe93f2f930edbf963e77077f5fdf6b95a012ff82dc7ab0bd33fff7b260859a"
+      sha256 "9db4f5e6c635d8750887e4b60b7afe059529d179a8623bcf99e66dc6e193e48d"
     end
   end
 
